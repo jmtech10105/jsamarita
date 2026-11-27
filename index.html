@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JSamarita Construction Services</title>
+<script>
+  const pages = {"residential-building":"expertise.html#residential-building","gallery":"gallery.html","about":"about.html","land-development":"expertise.html#land-development","services":"services.html","renovation":"services.html#renovation","expertise":"expertise.html","housing":"expertise.html#housing","team-title":"team.html#team-title","contact":"contact.html","team":"team.html","commercial-institutional":"expertise.html#commercial-institutional","home":"index.html","hero-title":"index.html#hero-title","construction":"services.html#construction","planning":"services.html#planning"};
+  const section = window.location.hash.slice(1);
+  const target = Object.hasOwn(pages, section) ? pages[section] : 'index.html';
+  window.location.replace('Pages/' + target);
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=Pages/index.html"></noscript>
+</head>
+<body>
+<p><a href="Pages/index.html">Open JSamarita Construction Services</a></p>
+</body>
+</html>
